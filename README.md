@@ -1,6 +1,3 @@
-# autonomous-uav-uuv-systems
-Sanitized software and integration documentation covering Teknofest UAV, TÜBİTAK High School UAV, and Unmanned Underwater Systems projects.
-
 # Autonomous UAV & UUV Systems Documentation
 
 > Sanitized engineering notes covering software workflows, perception interfaces, and system verification across unmanned aerial and underwater vehicle competitions.
