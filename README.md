@@ -4,19 +4,19 @@
 
 ---
 
-## 📌 Overview
+## Overview
 Unmanned aerial vehicles (UAVs) and unmanned underwater vehicles (UUVs) operate under strict timing, sensor noise, and reliability constraints. This repository consolidates high-level architectural notes and verification practices from multi-season competition work without exposing restricted team source code.
 
 ---
 
-## 🎯 Timeline & Responsibilities
+## Timeline & Responsibilities
 - **Teknofest UAV (2022–2023):** Software team member supporting mission logic and integration workflows.
 - **Teknofest Unmanned Underwater Systems (2024–2025):** Team Captain & primary Software/Hardware Lead (*NDB* entry).
 - **TÜBİTAK High School UAV Competition:** Project submissions in February 2025 and February 2026.
 
 ---
 
-## ⚙️ Core Technical Domains
+## Core Technical Domains
 
 ### 1. Vision & Perception Interfaces
 - Modular camera frame ingestion and lightweight pre-processing pipelines.
@@ -39,7 +39,7 @@ A staged validation sequence reduces field risk before live runs:
 
 ---
 
-## 🧩 Illustrative Interface Contract (Pseudo-Code)
+## Illustrative Interface Contract (Pseudo-Code)
 
 ```python
 # Conceptual boundary between perception and mission control (illustrative only)
